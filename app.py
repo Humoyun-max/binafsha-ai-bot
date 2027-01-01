@@ -43,7 +43,7 @@ def webhook():
                     comment_id = val.get("id")
                     text = val.get("text", "")
                     username = val.get("from", {}).get("username", "")
-                    if comment_id and text and username != "binafsha_apteka_":
+                    if comment_id and text:
                         reply_to_comment(comment_id, text)
     return "OK", 200
 
